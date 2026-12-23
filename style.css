@@ -3,10 +3,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body,h1,h2,h3,p,ul{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit;text-decoration:none}
-img,svg{display:block;max-width:100%}
-.thumb{display:block;position:relative;overflow:hidden;aspect-ratio:16/9}
-.thumb img{width:100%;height:100%;object-fit:cover}
-.video-title,.video-state,.label,.state{display:block}
+img,svg{display:block;max-width:100%}.label,.state{display:block}
 h1,h2,h3{text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 body{background:#1b1638;color:#e9efff;font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
@@ -35,10 +32,14 @@ h2{font-size:1.6rem;margin-bottom:2rem}
 .topics{background:#c9dcff;color:#1b1638}
 .topics ul{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
 .topic h3{font-size:1.1rem;margin-bottom:.6rem}
-.videos ul{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
-.thumb{border-radius:50% / 50%;aspect-ratio:1;background:radial-gradient(circle at 32% 30%,#6d65b3,#2f2860 70%);max-width:16rem}
-.video:nth-child(2) .thumb{background:radial-gradient(circle at 32% 30%,#ff9d83,#9c3a33 75%)}
-.video:nth-child(3) .thumb{background:radial-gradient(circle at 32% 30%,#a9e6d6,#2b7568 75%)}
-.video-title{font-weight:600;font-size:1.15rem;margin-top:1rem}.video-state{color:#b3bce6}
 .about{border-top:1.5px solid #5a5394}.about p{max-width:38rem;font-size:1.3rem}
-@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);padding:2rem 0 1rem 6vw;gap:1rem}.words{padding-right:6vw}.system{width:100%;margin:0}.topics ul,.videos ul{grid-template-columns:1fr}.p3{--s:3.6rem}.p2{--s:3.2rem}.p1{--s:2.6rem}section{padding:3.5rem 6vw}}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);padding:2rem 0 1rem 6vw;gap:1rem}.words{padding-right:6vw}.system{width:100%;margin:0}.topics ul{grid-template-columns:1fr}.p3{--s:3.6rem}.p2{--s:3.2rem}.p1{--s:2.6rem}section{padding:3.5rem 6vw}}
+/* Movement */
+.sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.system{margin-right:0}
+.r1{width:40%;height:40%}.r2{width:58%;height:58%}.r3{width:76%;height:76%}
+.sun{width:12%;height:12%}
+.link{padding:0;align-items:center;text-align:center;white-space:nowrap;transform:translate(-50%,calc(var(--s)/-2))}
+.planet{position:static;margin:0 0 .3rem}
+.label,.state{background:none;text-shadow:0 0 6px #1b1638,0 0 6px #1b1638}
+.topic{transition:transform .3s}.topic:hover{transform:translateY(-.4rem)}
